@@ -27,18 +27,18 @@ export async function generateMetadata({
   if (!proj) return {};
 
   return {
-    title: `${proj.title} — Case Study by Sorence Nora`,
+    title: `${proj.title} — Project Case Study | Sorence Nora`,
     description: proj.overview,
     keywords: proj.technologies,
     alternates: {
       canonical: `${siteConfig.siteUrl}/projects/${proj.slug}`,
     },
     openGraph: {
-      title: `${proj.title} — Case Study by Sorence Nora`,
+      title: `${proj.title} — Project Case Study | Sorence Nora`,
       description: proj.overview,
       url: `${siteConfig.siteUrl}/projects/${proj.slug}`,
       type: "article",
-      locale: "en_PH",
+      locale: siteConfig.locale,
       images: [
         {
           url: proj.ogImage,
@@ -50,7 +50,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: `${proj.title} — Case Study by Sorence Nora`,
+      title: `${proj.title} — Project Case Study | Sorence Nora`,
       description: proj.overview,
       images: [proj.ogImage],
     },

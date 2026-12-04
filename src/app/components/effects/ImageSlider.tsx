@@ -11,6 +11,7 @@ interface ImageSliderProps {
   /** Design dimensions — used only to compute the slider's aspect ratio. */
   width: number;
   height: number;
+  objectFit?: "contain" | "cover";
   /**
    * Responsive sizes hint passed to next/image.
    * Defaults match the About-page hero breakpoints; override if reused elsewhere.
@@ -33,6 +34,7 @@ const ImageSlider = ({
   alt,
   width,
   height,
+  objectFit = "contain",
   sizes = DEFAULT_SIZES,
   className = "",
 }: ImageSliderProps) => {
@@ -147,6 +149,7 @@ const ImageSlider = ({
         className="object-contain"
         style={{
           userSelect: "none",
+          objectFit,
           clipPath: `polygon(0 0, ${sliderValue}% 0, ${sliderValue}% 100%, 0 100%)`,
         }}
       />
@@ -160,6 +163,7 @@ const ImageSlider = ({
         className="object-contain"
         style={{
           userSelect: "none",
+          objectFit,
           clipPath: `polygon(${sliderValue}% 0, 100% 0, 100% 100%, ${sliderValue}% 100%)`,
         }}
       />

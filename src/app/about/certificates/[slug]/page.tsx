@@ -28,34 +28,33 @@ export async function generateMetadata({
   const description =
     cert.description ??
     `${cert.recipient ?? "Sorence Nora"} completed "${cert.title}" from ${cert.issuer}.`;
+  const title = `${cert.title} — ${cert.issuer} Certificate | ${siteConfig.name}`;
 
   return {
-    title: `${cert.title} — Certificate | ${siteConfig.name}`,
+    title,
     description,
     keywords: cert.skills,
     alternates: {
       canonical: `${siteConfig.siteUrl}/about/certificates/${cert.slug}`,
     },
     openGraph: {
-      title: `${cert.title} — Certificate by ${cert.issuer}`,
+      title,
       description,
       url: `${siteConfig.siteUrl}/about/certificates/${cert.slug}`,
-      type: "article",
-      locale: "en_PH",
+      type: "website",
+      locale: siteConfig.locale,
       images: [
         {
-          url: siteConfig.author.image,
-          width: 400,
-          height: 400,
+          url: cert.image,
           alt: `${cert.title} — Certificate from ${cert.issuer}`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${cert.title} — Certificate by ${cert.issuer}`,
+      title,
       description,
-      images: [siteConfig.author.image],
+      images: [cert.image],
     },
   };
 }

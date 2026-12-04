@@ -10,9 +10,9 @@ import { breadcrumbJsonLd, projectJsonLd } from "@/lib/seo";
 import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
-  title: "Projects — Web Development Work by Sorence Nora",
+  title: "Web Development Projects & Case Studies | Sorence Nora",
   description:
-    "Portfolio of web applications built by Sorence Nora, a full-stack web developer from the Philippines. Showcasing projects built with React, Next.js, TypeScript, and Tailwind CSS.",
+    "Explore web development projects by Sorence Nora, including client websites, applications, and prototypes. Read case studies covering implementation, technologies, and lessons learned.",
   keywords: [
     "Sorence Nora projects",
     "web development portfolio",
@@ -24,12 +24,27 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${siteConfig.siteUrl}/projects` },
   openGraph: {
-    title: "Projects — Web Development Work by Sorence Nora",
+    title: "Web Development Projects & Case Studies | Sorence Nora",
     description:
-      "Portfolio of web applications built with React, Next.js, TypeScript, and Tailwind CSS.",
+      "Client websites, applications, and prototypes with detailed case studies by Sorence Nora.",
     url: `${siteConfig.siteUrl}/projects`,
     type: "website",
-    locale: "en_PH",
+    locale: siteConfig.locale,
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Sorence Nora — web development projects and case studies",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Web Development Projects & Case Studies | Sorence Nora",
+    description:
+      "Client websites, applications, and prototypes with detailed case studies by Sorence Nora.",
+    images: ["/og-image.svg"],
   },
 };
 

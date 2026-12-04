@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import SiteBackground from "@/app/components/effects/SiteBackground";
+import { siteConfig } from "@/lib/siteConfig";
 import "./globals.css";
 
 const spaceGrotesk = localFont({
@@ -39,75 +41,41 @@ const jetbrainsMono = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sorence-nora.vercel.app"),
-  title: "Sorence Nora — Frontend Web Developer & Software Developer",
+  metadataBase: new URL(siteConfig.siteUrl),
+  title: "Sorence Nora | Frontend Web Developer in the Philippines",
   description:
-    "Frontend web developer from the Philippines building modern, responsive web applications with React, Next.js, and TypeScript. Portfolio of projects and frontend development work.",
-  keywords: [
-    "Sorence Nora",
-    "Frontend Web Developer",
-    "Web Developer",
-    "Software Developer",
-    "React Developer",
-    "Next.js Developer",
-    "TypeScript Developer",
-    "JavaScript Developer",
-    "developer portfolio",
-    "responsive web developer",
-    "modern web developer",
-    "frontend development",
-    "web application development",
-    "React.js development",
-    "Next.js development",
-    "TypeScript development",
-    "Tailwind CSS development",
-    "responsive web applications",
-    "responsive web design",
-    "web development portfolio",
-    "frontend developer Philippines",
-    "web developer Philippines",
-    "software developer Philippines",
-    "developer portfolio Philippines",
-  ],
-  authors: [{ name: "Sorence Nora" }],
-  creator: "Sorence Nora",
-  publisher: "Sorence Nora",
+    "Portfolio of Sorence Nora, a frontend web developer in the Philippines. Explore React, Next.js, and TypeScript projects, case studies, technical skills, and certificates.",
+  keywords: siteConfig.keywords,
+  authors: [{ name: siteConfig.author.name, url: siteConfig.siteUrl }],
+  creator: siteConfig.author.name,
+  publisher: siteConfig.author.name,
   openGraph: {
-    title: "Sorence Nora — Frontend Web Developer & Software Developer",
+    title: "Sorence Nora | Frontend Web Developer in the Philippines",
     description:
-      "Frontend web developer from the Philippines building modern, responsive web applications with React, Next.js, and TypeScript.",
+      "Portfolio of Sorence Nora, a frontend web developer in the Philippines. Explore React, Next.js, and TypeScript projects and case studies.",
     type: "website",
-    url: "https://sorence-nora.vercel.app",
-    siteName: "Sorence Nora",
-    locale: "en_PH",
+    url: siteConfig.siteUrl,
+    siteName: siteConfig.name,
+    locale: siteConfig.locale,
     images: [
       {
-        url: "https://sorence-nora.vercel.app/sorence-nora-profile-photo.png",
-        width: 400,
-        height: 400,
-        alt: "Sorence Nora — Frontend Web Developer from the Philippines",
-      },
-      {
-        url: "https://sorence-nora.vercel.app/sorence-nora-portfolio-logo.png",
-        width: 400,
-        height: 400,
-        alt: "Sorence Nora — Portfolio Logo",
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Sorence Nora — frontend web developer portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sorence Nora — Frontend Web Developer & Software Developer",
+    title: "Sorence Nora | Frontend Web Developer in the Philippines",
     description:
-      "Frontend web developer from the Philippines building modern, responsive web applications with React, Next.js, and TypeScript.",
-    images: ["https://sorence-nora.vercel.app/sorence-nora-profile-photo.png"],
+      "Explore React, Next.js, and TypeScript projects and case studies by Sorence Nora.",
+    images: ["/og-image.svg"],
   },
   icons: {
     icon: "/favicon-v2.png",
     apple: "/favicon-v2.png",
-  },
-  alternates: {
-    canonical: "https://sorence-nora.vercel.app",
   },
 };
 
@@ -130,7 +98,9 @@ export default function RootLayout({
         <meta name="theme-color" content="#08090b" />
         <meta name="color-scheme" content="dark" />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <SiteBackground>{children}</SiteBackground>
+      </body>
     </html>
   );
 }

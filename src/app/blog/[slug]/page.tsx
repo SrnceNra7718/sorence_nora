@@ -25,7 +25,7 @@ export async function generateMetadata({
     title: post.title,
     description: post.description,
     keywords: post.tags,
-    authors: [{ name: post.author }],
+    authors: [{ name: post.author, url: siteConfig.siteUrl }],
     alternates: {
       canonical: `${siteConfig.siteUrl}/blog/${post.slug}`,
     },
@@ -36,7 +36,7 @@ export async function generateMetadata({
       type: "article",
       publishedTime: post.datePublished,
       modifiedTime: post.dateModified,
-      locale: "en_PH",
+      locale: siteConfig.locale,
       authors: [post.author],
       tags: post.tags,
       images: [
