@@ -4,9 +4,8 @@ import { Metadata } from "next";
 import PageLayout from "@/app/components/layout/PageLayout";
 import JsonLd from "@/app/components/SEO/JsonLd";
 import { siteConfig, techDescriptions } from "@/lib/siteConfig";
-import { breadcrumbJsonLd, projectJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd } from "@/lib/seo";
 import { stackCategories } from "@/lib/stack";
-import { projects } from "@/lib/projects";
 
 const techLinkMap: Record<string, string> = {
   HTML5: "/skills",
@@ -33,9 +32,9 @@ const categoryDescriptions: Record<string, string> = {
 };
 
 export const metadata: Metadata = {
-  title: "Technical Skills — Technologies I Build With",
+  title: "Frontend Developer Skills & Technologies | Sorence Nora",
   description:
-    "Technical skills and technology stack of Sorence Nora, a frontend web developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase. Learn how each technology is used in my projects.",
+    "Explore the frontend and full-stack technologies Sorence Nora uses across web projects, including React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
   keywords: [
     "React developer",
     "Next.js developer",
@@ -48,12 +47,27 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${siteConfig.siteUrl}/skills` },
   openGraph: {
-    title: "Technical Skills — Technologies I Build With",
+    title: "Frontend Developer Skills & Technologies | Sorence Nora",
     description:
-      "Frontend web developer specializing in React, Next.js, TypeScript, Tailwind CSS, and Supabase.",
+      "A practical overview of the technologies used by Sorence Nora across frontend and full-stack web projects.",
     url: `${siteConfig.siteUrl}/skills`,
     type: "website",
-    locale: "en_PH",
+    locale: siteConfig.locale,
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Sorence Nora — frontend developer skills and technologies",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Frontend Developer Skills & Technologies | Sorence Nora",
+    description:
+      "A practical overview of the technologies used by Sorence Nora across frontend and full-stack web projects.",
+    images: ["/og-image.svg"],
   },
 };
 
@@ -63,20 +77,9 @@ const SkillsPage = () => {
     { label: "Skills", href: "/skills" },
   ];
 
-  const projectStructuredData = projects.map((p) =>
-    projectJsonLd({
-      name: p.title,
-      description: p.description,
-      slug: p.slug,
-      image: p.ogImage,
-      dateCreated: p.dateCreated,
-      author: "Sorence Nora",
-    }),
-  );
-
   return (
     <PageLayout>
-      <JsonLd data={[breadcrumbJsonLd(breadcrumbs), ...projectStructuredData]} />
+      <JsonLd data={[breadcrumbJsonLd(breadcrumbs)]} />
       <section className="section-pad pt-[60px] md:pt-[150px]">
         <div className="wrap">
           <div className="eyebrow" data-circuit-node="stack">

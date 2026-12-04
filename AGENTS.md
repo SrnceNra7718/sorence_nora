@@ -56,10 +56,10 @@ src/
 
 ## SEO Notes
 
-- Metadata is defined per-page using Next.js `export const metadata`
+- Page metadata uses Next.js `export const metadata` or `generateMetadata` for data-driven routes
 - Layout metadata in `layout.tsx` provides defaults
 - JSON-LD structured data rendered via `<JsonLd>` component
-- Static `public/robots.txt` and `public/sitemap.xml`
+- Generated `robots.txt` and `sitemap.xml` from `src/app/robots.ts` and `src/app/sitemap.ts`
 - Canonical URLs set via `alternates.canonical` on each page
 
 ## Certificates

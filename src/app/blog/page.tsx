@@ -9,9 +9,9 @@ import { breadcrumbJsonLd } from "@/lib/seo";
 import { blogPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog — Full-Stack Development Notes by Sorence Nora",
+  title: "Web Development Articles & Case Studies | Sorence Nora",
   description:
-    "Technical articles on full-stack development, React, Next.js, TypeScript, Tailwind CSS, and responsive web design by Sorence Nora, a full-stack web developer from the Philippines.",
+    "Technical articles and project case studies by Sorence Nora, covering frontend development, React, Next.js, TypeScript, responsive design, and lessons from real projects.",
   keywords: [
     "full-stack development blog",
     "React articles",
@@ -23,12 +23,27 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: `${siteConfig.siteUrl}/blog` },
   openGraph: {
-    title: "Blog — Full-Stack Development Notes by Sorence Nora",
+    title: "Web Development Articles & Case Studies | Sorence Nora",
     description:
-      "Technical articles on full-stack development, React, Next.js, TypeScript, and Tailwind CSS.",
+      "Frontend development articles and case studies covering React, Next.js, TypeScript, and real projects.",
     url: `${siteConfig.siteUrl}/blog`,
     type: "website",
-    locale: "en_PH",
+    locale: siteConfig.locale,
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Sorence Nora — web development articles and case studies",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Web Development Articles & Case Studies | Sorence Nora",
+    description:
+      "Frontend development articles and case studies covering React, Next.js, TypeScript, and real projects.",
+    images: ["/og-image.svg"],
   },
 };
 

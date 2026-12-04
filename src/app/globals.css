@@ -236,39 +236,6 @@
     border-color: var(--line-strong);
   }
 
-  .bg-grid {
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 64px 64px;
-    opacity: 0.35;
-    mask-image: radial-gradient(
-      ellipse 80% 60% at 50% 0%,
-      #000 40%,
-      transparent 100%
-    );
-  }
-
-  .bg-glow {
-    position: fixed;
-    top: -20%;
-    left: 50%;
-    width: 1200px;
-    height: 900px;
-    z-index: 0;
-    pointer-events: none;
-    transform: translateX(-50%);
-    background: radial-gradient(
-      closest-side,
-      rgba(59, 130, 246, 0.1),
-      transparent 70%
-    );
-  }
-
   .cursor-dot,
   .cursor-ring {
     position: fixed;

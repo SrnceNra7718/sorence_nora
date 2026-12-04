@@ -6,6 +6,10 @@ export interface BreadcrumbItem {
   href: string;
 }
 
+function absoluteUrl(url: string): string {
+  return new URL(url, siteConfig.siteUrl).toString();
+}
+
 export function createMetadata(params: {
   title?: string;
   description?: string;
@@ -82,11 +86,13 @@ export function personJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": `${siteConfig.siteUrl}/#person`,
     name: siteConfig.author.name,
     url: siteConfig.siteUrl,
     jobTitle: siteConfig.author.jobTitle,
     description: siteConfig.author.bio,
-    location: {
+    email: siteConfig.social.email,
+    homeLocation: {
       "@type": "Place",
       name: siteConfig.location,
     },
@@ -104,27 +110,16 @@ export function personJsonLd(): Record<string, unknown> {
 }
 
 export function websiteJsonLd() {
-  const person = personJsonLd();
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteConfig.siteUrl}/#website`,
     name: siteConfig.name,
     description: siteConfig.description,
     url: siteConfig.siteUrl,
-    author: person,
+    author: { "@id": `${siteConfig.siteUrl}/#person` },
+    publisher: { "@id": `${siteConfig.siteUrl}/#person` },
     inLanguage: siteConfig.localeLong,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${siteConfig.siteUrl}/search?q={search_term_string}`,
-        actionPlatform: [
-          "https://schema.org/DesktopWebPlatform",
-          "https://schema.org/MobileWebPlatform",
-        ],
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -153,23 +148,34 @@ export function articleJsonLd(article: {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
+    url: `${siteConfig.siteUrl}/blog/${article.slug}`,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${siteConfig.siteUrl}/blog/${article.slug}`,
+    },
     headline: article.title,
     description: article.description,
     author: {
       "@type": "Person",
       name: siteConfig.author.name,
+      url: siteConfig.siteUrl,
     },
     publisher: {
       "@type": "Organization",
+      "@id": `${siteConfig.siteUrl}/#organization`,
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.siteUrl}/favicon-v2.png`,
+        url: `${siteConfig.siteUrl}/sorence-nora-portfolio-logo.png`,
+        width: 400,
+        height: 400,
       },
     },
     datePublished: article.datePublished,
     dateModified: article.dateModified ?? article.datePublished,
-    image: article.image ?? `${siteConfig.siteUrl}/sorence-nora-profile-photo.png`,
+    image: absoluteUrl(
+      article.image ?? `${siteConfig.siteUrl}/sorence-nora-profile-photo.png`,
+    ),
     articleSection: "Blog",
     keywords: article.tags ? article.tags.join(", ") : undefined,
   };
@@ -191,8 +197,10 @@ export function projectJsonLd(project: {
     "@type": "CreativeWork",
     name: project.name,
     description: project.description,
-    url: project.url ?? `${siteConfig.siteUrl}/projects/${project.slug}`,
-    image: project.image,
+    url: absoluteUrl(
+      project.url ?? `${siteConfig.siteUrl}/projects/${project.slug}`,
+    ),
+    image: absoluteUrl(project.image),
     author: {
       "@type": "Person",
       name: project.author,
@@ -206,27 +214,13 @@ export function projectJsonLd(project: {
   };
 }
 
-export function faqJsonLd(questions: Array<{ question: string; answer: string }>) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: questions.map((q) => ({
-      "@type": "Question",
-      name: q.question,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: q.answer,
-      },
-    })),
-  };
-}
-
-export function profilePageJsonLd() {
+export function profilePageJsonLd(url = siteConfig.siteUrl) {
   return {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    url: siteConfig.siteUrl,
-    dateModified: new Date().toISOString(),
+    "@id": `${url}#profile`,
+    name: `${siteConfig.name} | Frontend Developer Portfolio`,
+    url,
     mainEntity: personJsonLd(),
   };
 }
@@ -240,6 +234,7 @@ export function certificateJsonLd(certificate: {
   courseType?: string;
   issuer: string;
   slug: string;
+  image?: string;
   skills?: string[];
   learningPath?: {
     provider: string;
@@ -250,9 +245,6 @@ export function certificateJsonLd(certificate: {
     "@type": "Organization",
     name: certificate.issuer,
   };
-  if (certificate.credentialId) {
-    recognizedBy.identifier = certificate.credentialId;
-  }
 
   const credential: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -264,6 +256,12 @@ export function certificateJsonLd(certificate: {
     inLanguage: "en",
   };
 
+  if (certificate.image) {
+    credential.image = absoluteUrl(certificate.image);
+  }
+  if (certificate.credentialId) {
+    credential.identifier = certificate.credentialId;
+  }
   if (certificate.description) {
     credential.description = certificate.description;
   }
@@ -271,7 +269,11 @@ export function certificateJsonLd(certificate: {
     credential.dateCreated = certificate.dateISO;
   }
   if (certificate.skills && certificate.skills.length > 0) {
-    credential.educationalAlignment = certificate.skills;
+    credential.educationalAlignment = certificate.skills.map((skill) => ({
+      "@type": "AlignmentObject",
+      alignmentType: "assesses",
+      targetName: skill,
+    }));
   }
   if (certificate.learningPath) {
     credential.partOf = {
@@ -292,14 +294,18 @@ export function certificateCollectionJsonLd(certificates: {
   issuer: string;
   slug: string;
 }[]) {
-  const collection = certificates.map((cert) => ({
-    "@type": "EducationalOccupationalCredential",
-    name: cert.title,
-    recognizedBy: {
-      "@type": "Organization",
-      name: cert.issuer,
+  const collection = certificates.map((cert, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    item: {
+      "@type": "EducationalOccupationalCredential",
+      name: cert.title,
+      recognizedBy: {
+        "@type": "Organization",
+        name: cert.issuer,
+      },
+      url: `${siteConfig.siteUrl}/about/certificates/${cert.slug}`,
     },
-    url: `${siteConfig.siteUrl}/about/certificates/${cert.slug}`,
   }));
 
   return {

@@ -4,7 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { Certificate } from "@/lib/certificates";
 
-interface PdfPreviewProps {
+export interface PdfPreviewProps {
   certificate: Certificate;
   compact?: boolean;
 }
