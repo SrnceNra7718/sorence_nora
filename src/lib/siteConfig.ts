@@ -1,18 +1,19 @@
 export const siteConfig = {
   name: "Sorence Nora",
   shortName: "Sorence",
-  title: "Sorence Nora | Frontend Web Developer & Software Developer",
+  title:
+    "Full-Stack Web Developer in the Philippines | Sorence Nora",
   titleTemplate: "%s | Sorence Nora",
   description:
-    "Frontend web developer from the Philippines building modern, responsive web applications with React, Next.js, TypeScript, and Tailwind CSS. Specializing in UI development, web application architecture, and production-ready frontend engineering.",
+    "Full-stack web developer in the Philippines building complete business websites and conversion-focused landing pages with React, Next.js, TypeScript, and Supabase.",
   siteUrl: "https://sorence-nora.vercel.app",
   locale: "en_PH",
   localeLong: "en-PH",
   location: "Philippines",
   author: {
     name: "Sorence Nora",
-    bio: "Frontend web developer from the Philippines specializing in modern, responsive web applications built with React, Next.js, TypeScript, and Tailwind CSS.",
-    jobTitle: "Frontend Web Developer",
+    bio: "Full-stack web developer building complete business websites and conversion-focused landing pages with React, Next.js, TypeScript, and Supabase.",
+    jobTitle: "Full-Stack Web Developer",
     location: "Philippines",
     image: "https://sorence-nora.vercel.app/sorence-nora-profile-photo.png",
     imageWidth: 400,

@@ -42,17 +42,15 @@ const jetbrainsMono = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
-  title: "Sorence Nora | Frontend Web Developer in the Philippines",
-  description:
-    "Portfolio of Sorence Nora, a frontend web developer in the Philippines. Explore React, Next.js, and TypeScript projects, case studies, technical skills, and certificates.",
+  title: siteConfig.title,
+  description: siteConfig.description,
   keywords: siteConfig.keywords,
   authors: [{ name: siteConfig.author.name, url: siteConfig.siteUrl }],
   creator: siteConfig.author.name,
   publisher: siteConfig.author.name,
   openGraph: {
-    title: "Sorence Nora | Frontend Web Developer in the Philippines",
-    description:
-      "Portfolio of Sorence Nora, a frontend web developer in the Philippines. Explore React, Next.js, and TypeScript projects and case studies.",
+    title: siteConfig.title,
+    description: siteConfig.description,
     type: "website",
     url: siteConfig.siteUrl,
     siteName: siteConfig.name,
@@ -68,9 +66,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sorence Nora | Frontend Web Developer in the Philippines",
-    description:
-      "Explore React, Next.js, and TypeScript projects and case studies by Sorence Nora.",
+    title: siteConfig.title,
+    description: siteConfig.description,
     images: ["/og-image.svg"],
   },
   icons: {
