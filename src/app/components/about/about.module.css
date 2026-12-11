@@ -62,9 +62,69 @@
   pointer-events: none;
 }
 
+@media (max-width: 1100px) {
+  .sectionNav {
+    display: flex;
+    top: 78px;
+    right: auto;
+    left: 50%;
+    bottom: auto;
+    width: min(360px, calc(100vw - 48px));
+    transform: translateX(-50%);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+    padding: 9px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--bg-1) 88%, transparent);
+    backdrop-filter: blur(14px);
+    pointer-events: auto;
+  }
+
+  .sectionNav::before {
+    content: "";
+    position: absolute;
+    left: 22px;
+    right: 22px;
+    top: 50%;
+    height: 1px;
+    background: var(--line-strong);
+  }
+
+  .sectionNav .navItem {
+    z-index: 1;
+    display: grid;
+    width: auto;
+    flex: 1;
+    place-items: center;
+  }
+
+  .sectionNav .navDot {
+    position: relative;
+    right: auto;
+    display: block;
+    width: 9px;
+    height: 9px;
+    background: var(--bg-1);
+  }
+
+  .sectionNav .navLabel {
+    display: none;
+  }
+}
+
 @media (min-width: 1101px) {
   .sectionNav {
     display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .sectionNav {
+    top: auto;
+    bottom: 86px;
   }
 }
 

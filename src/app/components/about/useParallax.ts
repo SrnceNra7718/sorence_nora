@@ -183,7 +183,7 @@ export function useParallax(): ParallaxApi {
   useEffect(() => {
     measure();
     progressBars.current = Array.from(
-      document.querySelectorAll<HTMLElement>(".about-scroll-progress")
+      document.querySelectorAll<HTMLElement>(".page-scroll-progress")
     );
     window.addEventListener("scroll", request, { passive: true });
     window.addEventListener("resize", measure, { passive: true });
