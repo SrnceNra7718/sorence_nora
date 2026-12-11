@@ -21,14 +21,13 @@ import {
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Sorence Nora | Frontend Web Developer in the Philippines",
-  description:
-    "Portfolio of Sorence Nora, a frontend web developer in the Philippines. Explore React, Next.js, and TypeScript projects, case studies, technical skills, and certificates.",
+  title: siteConfig.title,
+  description: siteConfig.description,
   alternates: { canonical: siteConfig.siteUrl },
   openGraph: {
-    title: "Sorence Nora | Frontend Web Developer in the Philippines",
+    title: siteConfig.title,
     description:
-      "Explore React, Next.js, and TypeScript projects and case studies by Sorence Nora, a frontend web developer in the Philippines.",
+      siteConfig.description,
     url: siteConfig.siteUrl,
     type: "website",
     locale: siteConfig.locale,
@@ -43,9 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sorence Nora | Frontend Web Developer in the Philippines",
-    description:
-      "Explore React, Next.js, and TypeScript projects and case studies by Sorence Nora.",
+    title: siteConfig.title,
+    description: siteConfig.description,
     images: ["/og-image.svg"],
   },
 };
