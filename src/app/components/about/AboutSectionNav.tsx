@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { useMediaQuery } from "@/lib/useMediaQuery";
 import styles from "./about.module.css";
 
 const SECTIONS = [
@@ -15,7 +14,6 @@ const SECTIONS = [
 ];
 
 export default function AboutSectionNav() {
-  const wide = useMediaQuery("(min-width: 1101px)");
   const [active, setActive] = useState<string | null>("identity");
 
   useEffect(() => {
@@ -35,8 +33,6 @@ export default function AboutSectionNav() {
     });
     return () => observer.disconnect();
   }, []);
-
-  if (!wide) return null;
 
   return (
     <nav aria-label="About sections" className={styles.sectionNav}>

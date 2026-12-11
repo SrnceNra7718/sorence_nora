@@ -50,6 +50,41 @@ const Navbar = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    const progressBars = Array.from(
+      document.querySelectorAll<HTMLElement>(".page-scroll-progress"),
+    );
+
+    const updateProgress = () => {
+      const pageHeight = Math.max(
+        document.documentElement.scrollHeight,
+        document.body.scrollHeight,
+      );
+      const maxScroll = pageHeight - window.innerHeight;
+      const progress =
+        maxScroll > 0
+          ? Math.min(1, Math.max(0, window.scrollY / maxScroll))
+          : 0;
+      progressBars.forEach((bar) => {
+        bar.style.transform = `scaleX(${progress})`;
+      });
+    };
+
+    updateProgress();
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress, { passive: true });
+
+    const sizeObserver = new ResizeObserver(updateProgress);
+    sizeObserver.observe(document.documentElement);
+    sizeObserver.observe(document.body);
+
+    return () => {
+      window.removeEventListener("scroll", updateProgress);
+      window.removeEventListener("resize", updateProgress);
+      sizeObserver.disconnect();
+    };
+  }, []);
+
   const moveHighlight = useCallback((target: string) => {
     const container = linksContainerRef.current;
     const highlight = highlightRef.current;
@@ -152,13 +187,11 @@ const Navbar = () => {
             : ""
         }`}
       >
-        {pathname === "/about" && (
         <span
-          className="about-scroll-progress pointer-events-none absolute bottom-[-1px] left-[24px] right-[24px] h-px origin-left bg-accent"
+          className="page-scroll-progress pointer-events-none absolute bottom-[-1px] left-[24px] right-[24px] h-px origin-left bg-accent"
           style={{ transform: "scaleX(0)" }}
           aria-hidden="true"
         />
-        )}
         <Link
           href={getHref(navLinks[0])}
           className="flex items-center gap-[10px] font-display text-[15px] font-semibold tracking-[0.01em]"
@@ -235,13 +268,11 @@ const Navbar = () => {
         aria-label="Mobile navigation"
         className="fixed bottom-[18px] left-1/2 z-[90] flex w-[calc(100%-24px)] max-w-[1100px] -translate-x-1/2 items-center justify-center gap-[2px] rounded-[999px] border border-[rgba(59,130,246,0.22)] bg-[color-mix(in_srgb,var(--bg-1),transparent_28%)] px-[12px] py-[10px] backdrop-blur-[14px] transition-all duration-300 md:hidden"
       >
-        {pathname === "/about" && (
           <span
-            className="about-scroll-progress pointer-events-none absolute top-[-1px] left-[20px] right-[20px] h-px origin-left bg-accent"
+            className="page-scroll-progress pointer-events-none absolute top-[-1px] left-[20px] right-[20px] h-px origin-left bg-accent"
             style={{ transform: "scaleX(0)" }}
             aria-hidden="true"
           />
-        )}
         {navLinks.map(({ label, target, path }) => {
           const href = getHref({ label, target, path, num: "00" });
           const isActive = isActiveLink({
