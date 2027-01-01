@@ -25,6 +25,8 @@ const staticRouteImages: Record<string, string[]> = {
     "/og-image.svg",
     "/sorence-nora-profile-photo.png",
     "/sorence-nora-portfolio-logo.png",
+    "/forProject_Section/trans-tasman-visa-services-before.png",
+    "/forProject_Section/trans-tasman-visa-services-after.png",
     ...projects.slice(0, 2).map((project) => project.images[0]),
     ...blogPosts.slice(0, 2).map((post) => post.ogImage),
   ],

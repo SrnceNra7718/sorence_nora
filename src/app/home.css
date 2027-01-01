@@ -628,7 +628,7 @@
 }
 .sn-home .compare {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   border-radius: 22px;
   overflow: hidden;
   background: var(--bg-1);
@@ -638,16 +638,12 @@
 .sn-home .pane {
   position: absolute;
   inset: 0;
-  padding: clamp(16px, 4vw, 40px);
-  display: grid;
-  align-content: center;
+}
+.sn-home .compare-image {
+  object-fit: cover;
 }
 .sn-home .pane-after {
-  background: var(--bg-1);
   clip-path: inset(0 0 0 var(--pos));
-}
-.sn-home .pane-before {
-  background: var(--bg-2);
 }
 .sn-home .tag {
   position: absolute;
@@ -664,79 +660,6 @@
 }
 .sn-home .tag-r {
   right: 14px;
-}
-.sn-home .messy {
-  font-family: "Times New Roman", serif;
-}
-.sn-home .messy small {
-  display: block;
-  font-size: 10px;
-  color: #777;
-  margin-bottom: 14px;
-  letter-spacing: 1px;
-}
-.sn-home .messy h4 {
-  font-family: Impact, "Arial Black", sans-serif;
-  font-size: clamp(1rem, 3.6vw, 1.7rem);
-  font-weight: 400;
-  color: #8a1c1c;
-  letter-spacing: 0;
-  line-height: 1.15;
-}
-.sn-home .messy p {
-  font-size: clamp(0.62rem, 1.6vw, 0.8rem);
-  color: #555;
-  margin: 6px 0 18px;
-  line-height: 1.3;
-  max-width: 90%;
-}
-.sn-home .messy-btns {
-  display: flex;
-  gap: 4px;
-  flex-wrap: wrap;
-}
-.sn-home .messy-btns span {
-  font:
-    11px Arial,
-    sans-serif;
-  padding: 3px 8px;
-  background: #cfcfcf;
-  border: 1px solid #999;
-}
-.sn-home .clean {
-  display: grid;
-  gap: clamp(8px, 1.8vw, 16px);
-  justify-items: start;
-}
-.sn-home .clean-brand {
-  font: 700 clamp(0.7rem, 1.6vw, 0.9rem) var(--display);
-  color: var(--blue);
-}
-.sn-home .clean h4 {
-  font-size: clamp(1.3rem, 4.6vw, 2.4rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.02;
-  color: var(--ink-0);
-  max-width: 14ch;
-  font-family: var(--display);
-}
-.sn-home .clean p {
-  font-size: clamp(0.78rem, 1.7vw, 1rem);
-  color: var(--muted);
-  max-width: 34ch;
-}
-.sn-home .clean-cta {
-  background: var(--signal);
-  color: var(--bg-0);
-  padding: clamp(8px, 1.6vw, 12px) clamp(14px, 2.4vw, 22px);
-  border-radius: 999px;
-  font-weight: 700;
-  font-size: clamp(0.75rem, 1.6vw, 0.95rem);
-}
-.sn-home .clean-note {
-  font-size: clamp(0.68rem, 1.4vw, 0.82rem);
-  color: var(--muted);
 }
 .sn-home .handle {
   position: absolute;
@@ -880,7 +803,7 @@
     left: 15px;
   }
   .sn-home .compare {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 16 / 9;
   }
 }
 @media (max-width: 360px) {
