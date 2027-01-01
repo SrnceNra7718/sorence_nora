@@ -59,7 +59,10 @@ const ProjectsPage = () => {
       name: p.title,
       description: p.description,
       slug: p.slug,
-      image: p.ogImage,
+      images: p.images.map((image) => ({
+        url: image,
+        caption: p.imageAlt[image],
+      })),
       dateCreated: p.dateCreated,
       author: "Sorence Nora",
       url: `${siteConfig.siteUrl}/projects/${p.slug}`,

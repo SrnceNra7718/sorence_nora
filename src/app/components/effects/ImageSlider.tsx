@@ -7,7 +7,8 @@ import { useMediaQuery } from "@/lib/useMediaQuery";
 interface ImageSliderProps {
   cartoonSrc: string;
   photoSrc: string;
-  alt: string;
+  cartoonAlt: string;
+  photoAlt: string;
   /** Design dimensions — used only to compute the slider's aspect ratio. */
   width: number;
   height: number;
@@ -31,7 +32,8 @@ const DEFAULT_SIZES =
 const ImageSlider = ({
   cartoonSrc,
   photoSrc,
-  alt,
+  cartoonAlt,
+  photoAlt,
   width,
   height,
   objectFit = "contain",
@@ -116,7 +118,7 @@ const ImageSlider = ({
     <div
       ref={containerRef}
       role="slider"
-      aria-label={alt}
+      aria-label="Compare Sorence Nora's illustrated portrait with her profile photo"
       aria-valuemin={MIN_VALUE}
       aria-valuemax={MAX_VALUE}
       aria-valuenow={Math.round(sliderValue)}
@@ -142,7 +144,7 @@ const ImageSlider = ({
       <Image
         id="sorence-nora-cartoon-avatar"
         src={cartoonSrc}
-        alt={alt}
+        alt={cartoonAlt}
         fill
         sizes={sizes}
         draggable="false"
@@ -156,7 +158,7 @@ const ImageSlider = ({
       <Image
         id="sorence-nora-profile-photo"
         src={photoSrc}
-        alt={alt}
+        alt={photoAlt}
         fill
         sizes={sizes}
         draggable="false"

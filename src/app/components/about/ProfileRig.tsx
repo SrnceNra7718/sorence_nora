@@ -55,7 +55,8 @@ export default function ProfileRig() {
         <ImageSlider
           cartoonSrc="/sorence-nora-cartoon-avatar.png"
           photoSrc="/sorence-nora-profile-photo.png"
-          alt="Drag to compare Sorence Nora's photo and illustrated portrait"
+          cartoonAlt="Illustrated portrait of Sorence Nora"
+          photoAlt="Profile photo of Sorence Nora, full-stack web developer in the Philippines"
           width={720}
           height={1080}
           objectFit="cover"

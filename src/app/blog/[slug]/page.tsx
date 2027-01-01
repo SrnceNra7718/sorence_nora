@@ -20,6 +20,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
+  const imageUrl = new URL(post.ogImage, siteConfig.siteUrl).toString();
 
   return {
     title: post.title,
@@ -41,7 +42,7 @@ export async function generateMetadata({
       tags: post.tags,
       images: [
         {
-          url: post.ogImage,
+          url: imageUrl,
           width: 1200,
           height: 630,
           alt: `${post.title} — article by ${post.author}`,
@@ -52,7 +53,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      images: [post.ogImage],
+      images: [imageUrl],
     },
   };
 }
@@ -207,13 +208,14 @@ const BlogPostPage = async ({ params }: BlogPostPageProps) => {
             <span>{post.readingTime}</span>
           </div>
 
-          {post.ogImage && post.ogImage !== "/forProject_Section/scs.png" && (
+          {post.ogImage && post.ogImage !== "/forProject_Section/student-clearance-monitor-dashboard.png" && (
             <div className="mt-[32px] aspect-[16/9] overflow-hidden rounded-[6px] border border-line">
               <Image
                 src={post.ogImage}
                 alt={post.title}
                 width={1200}
                 height={630}
+                priority
                 className="h-full w-full object-cover object-top"
               />
             </div>

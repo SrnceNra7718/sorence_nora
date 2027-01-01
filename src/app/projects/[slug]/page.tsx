@@ -25,6 +25,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const proj = projects.find((p) => p.slug === slug);
   if (!proj) return {};
+  const imageUrl = new URL(proj.ogImage, siteConfig.siteUrl).toString();
 
   return {
     title: `${proj.title} — Project Case Study | Sorence Nora`,
@@ -41,7 +42,7 @@ export async function generateMetadata({
       locale: siteConfig.locale,
       images: [
         {
-          url: proj.ogImage,
+          url: imageUrl,
           width: 1200,
           height: 630,
           alt: `${proj.title} — web application built with ${proj.technologies.join(", ")}`,
@@ -52,7 +53,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${proj.title} — Project Case Study | Sorence Nora`,
       description: proj.overview,
-      images: [proj.ogImage],
+      images: [imageUrl],
     },
   };
 }
@@ -83,7 +84,10 @@ const ProjectPage = async ({ params }: ProjectPageProps) => {
             name: proj.title,
             description: proj.description,
             slug: proj.slug,
-            image: proj.ogImage,
+            images: proj.images.map((image) => ({
+              url: image,
+              caption: proj.imageAlt[image],
+            })),
             dateCreated: proj.dateCreated,
             author: "Sorence Nora",
             url: `${siteConfig.siteUrl}/projects/${proj.slug}`,

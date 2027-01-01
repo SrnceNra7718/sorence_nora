@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
       "Case Study",
     ],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/seek-migration/homepage_hero.png",
+    ogImage: "/forProject_Section/seek-migration/seek-migration-homepage.png",
   },
   {
     slug: "subbie-street-garage-case-study",
@@ -53,7 +53,7 @@ export const blogPosts: BlogPost[] = [
       "Zod",
     ],
     readingTime: "8 min read",
-    ogImage: "/forProject_Section/subbie-street-garage/homepage_hero.png",
+    ogImage: "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png",
   },
   {
     slug: "subbie-street-garage-prototype-case-study",
@@ -67,7 +67,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Project Case Study",
     tags: ["HTML5", "CSS3", "SVG Animation", "JavaScript", "Case Study"],
     readingTime: "5 min read",
-    ogImage: "/forProject_Section/subbie-street-garage-proto/homepage_hero.png",
+    ogImage: "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png",
   },
   {
     slug: "stylish-flow-hair-beauty-case-study",
@@ -88,7 +88,7 @@ export const blogPosts: BlogPost[] = [
       "Case Study",
     ],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png",
+    ogImage: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png",
   },
   {
     slug: "brows-by-her-case-study",
@@ -111,7 +111,7 @@ export const blogPosts: BlogPost[] = [
       "Case Study",
     ],
     readingTime: "7 min read",
-    ogImage: "/forProject_Section/brows-by-her/homepage_hero.png",
+    ogImage: "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png",
   },
   {
     slug: "yenzhen-tailoring-case-study",
@@ -131,7 +131,7 @@ export const blogPosts: BlogPost[] = [
       "Case Study",
     ],
     readingTime: "7 min read",
-    ogImage: "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png",
+    ogImage: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png",
   },
   {
     slug: "student-clearance-monitor-case-study",
@@ -145,7 +145,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Project Case Study",
     tags: ["Next.js", "Supabase", "TypeScript", "Case Study"],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/scs.png",
+    ogImage: "/forProject_Section/student-clearance-monitor-dashboard.png",
   },
   {
     slug: "structuring-nextjs-app-router",
@@ -158,7 +158,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Development Practices",
     tags: ["Next.js", "Frontend Development", "Architecture"],
     readingTime: "5 min read",
-    ogImage: "/forVlog_Section/AppStructure.png",
+    ogImage: "/forVlog_Section/nextjs-app-router-project-structure.png",
   },
   {
     slug: "responsive-design-tailwind",
@@ -171,7 +171,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Responsive Design",
     tags: ["Tailwind CSS", "Responsive Design", "CSS"],
     readingTime: "4 min read",
-    ogImage: "/forVlog_Section/RespWebDes.png",
+    ogImage: "/forVlog_Section/responsive-design-tailwind-css.png",
   },
   {
     slug: "typescript-strict-mode-patterns",
@@ -184,7 +184,7 @@ export const blogPosts: BlogPost[] = [
     tag: "TypeScript",
     tags: ["TypeScript", "Frontend Development", "Architecture"],
     readingTime: "5 min read",
-    ogImage: "/forVlog_Section/TypeScript Strict Mode Best Practices.png",
+    ogImage: "/forVlog_Section/typescript-strict-mode-best-practices.png",
   },
   {
     slug: "supabase-realtime-data-patterns",
@@ -198,7 +198,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["Supabase", "Next.js", "TypeScript", "React"],
     readingTime: "6 min read",
     ogImage:
-      "/forVlog_Section/Real-Time Data Patterns with Supabase & Next.js.png",
+      "/forVlog_Section/supabase-realtime-data-patterns-nextjs.png",
   },
   {
     slug: "framer-motion-scroll-reveals",
@@ -211,7 +211,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Animation",
     tags: ["Framer Motion", "React", "Next.js"],
     readingTime: "4 min read",
-    ogImage: "/forVlog_Section/Scroll-Reveal Animations with Framer Motion.png",
+    ogImage: "/forVlog_Section/framer-motion-scroll-reveal-animations.png",
   },
   {
     slug: "seo-json-ld-nextjs",
@@ -224,7 +224,7 @@ export const blogPosts: BlogPost[] = [
     tag: "SEO",
     tags: ["Next.js", "SEO", "Frontend Development"],
     readingTime: "5 min read",
-    ogImage: "/forVlog_Section/SEO with JSON-LD in Next.js.png",
+    ogImage: "/forVlog_Section/nextjs-seo-json-ld-structured-data.png",
   },
   {
     slug: "react-hook-form-zod-validation",
@@ -238,7 +238,7 @@ export const blogPosts: BlogPost[] = [
     tags: ["React Hook Form", "Zod", "TypeScript", "React"],
     readingTime: "6 min read",
     ogImage:
-      "/forVlog_Section/Type-Safe Forms with React Hook Form and Zod.png",
+      "/forVlog_Section/react-hook-form-zod-type-safe-forms.png",
   },
 ];
 

@@ -260,7 +260,7 @@ The homepage `Work` section (`src/app/sections/Work.tsx`) currently highlights `
 - **Live URL**: MISSING — no verified public deployment
 - **Context**: OJT project at STI College, San Jose del Monte
 - **Stack**: HTML5, CSS3, Tailwind CSS, JavaScript, TypeScript, Next.js, Supabase, PostgreSQL
-- **Screenshots**: `/public/forProject_Section/scs.png`, `AdminPage.png`, `CashierPage.png`, `ProgHeadPage.png`, `RegistrarPage.png`
+- **Screenshots**: `/public/forProject_Section/student-clearance-monitor-dashboard.png`, `student-clearance-monitor-admin-dashboard.png`, `student-clearance-monitor-cashier-dashboard.png`, `student-clearance-monitor-program-head-dashboard.png`, `student-clearance-monitor-registrar-dashboard.png`
 
 #### 02 — Yenzhen Tailoring
 

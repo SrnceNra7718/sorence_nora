@@ -69,22 +69,22 @@ const studentClearanceMonitor: Project = {
   backendTech: ["Supabase", "PostgreSQL"],
   databaseTech: ["PostgreSQL (via Supabase)"],
   images: [
-    "/forProject_Section/scs.png",
-    "/forProject_Section/AdminPage.png",
-    "/forProject_Section/CashierPage.png",
-    "/forProject_Section/ProgHeadPage.png",
-    "/forProject_Section/RegistrarPage.png",
+    "/forProject_Section/student-clearance-monitor-dashboard.png",
+    "/forProject_Section/student-clearance-monitor-admin-dashboard.png",
+    "/forProject_Section/student-clearance-monitor-cashier-dashboard.png",
+    "/forProject_Section/student-clearance-monitor-program-head-dashboard.png",
+    "/forProject_Section/student-clearance-monitor-registrar-dashboard.png",
   ],
   imageAlt: {
-    "/forProject_Section/scs.png":
+    "/forProject_Section/student-clearance-monitor-dashboard.png":
       "Student Clearance Monitor dashboard showing student clearance records overview",
-    "/forProject_Section/AdminPage.png":
+    "/forProject_Section/student-clearance-monitor-admin-dashboard.png":
       "Admin department view of the Student Clearance Monitor showing administrative controls",
-    "/forProject_Section/CashierPage.png":
+    "/forProject_Section/student-clearance-monitor-cashier-dashboard.png":
       "Cashier department view of the Student Clearance Monitor showing financial clearance status",
-    "/forProject_Section/ProgHeadPage.png":
+    "/forProject_Section/student-clearance-monitor-program-head-dashboard.png":
       "Program head view of the Student Clearance Monitor showing department-level clearance tracking",
-    "/forProject_Section/RegistrarPage.png":
+    "/forProject_Section/student-clearance-monitor-registrar-dashboard.png":
       "Registrar department view of the Student Clearance Monitor showing final clearance records",
   },
   liveUrl: null,
@@ -133,7 +133,7 @@ const studentClearanceMonitor: Project = {
     results:
       "The system was successfully deployed at STI College, San Jose del Monte during the OJT period, replacing the manual clearance process with a digital workflow accessible through any modern browser.",
   },
-  ogImage: "/forProject_Section/scs.png",
+  ogImage: "/forProject_Section/student-clearance-monitor-dashboard.png",
 };
 
 const yenzhenTailoring: Project = {
@@ -168,36 +168,26 @@ const yenzhenTailoring: Project = {
     "tailwind-merge",
   ],
   images: [
-    "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png",
-    "/forProject_Section/yenzhen-tailoring/products_page.png",
-    "/forProject_Section/yenzhen-tailoring/gallery_page.png",
-    "/forProject_Section/yenzhen-tailoring/about_page.png",
-    "/forProject_Section/yenzhen-tailoring/contact_page.png",
-    "/forProject_Section/yenzhen-tailoring/homepage_mobilev2.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-product-catalog.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-finished-works-gallery.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-about-brand.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-contact-page.png",
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-mobile-homepage.png",
   ],
   imageAlt: {
-    "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png":
       "Yenzhen Tailoring homepage hero section with the brand name, tagline, and call-to-action buttons for browsing products and team packages",
-    "/forProject_Section/yenzhen-tailoring/products_page.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-product-catalog.png":
       "Yenzhen Tailoring product catalog page showing a responsive grid of custom sportswear items with category filters",
-    "/forProject_Section/yenzhen-tailoring/gallery_page.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-finished-works-gallery.png":
       "Yenzhen Tailoring finished works gallery displaying completed custom sportswear projects in a responsive image grid with lightbox",
-    "/forProject_Section/yenzhen-tailoring/about_page.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-about-brand.png":
       "Yenzhen Tailoring about page explaining the brand's focus on custom sublimation sportswear for basketball teams",
-    "/forProject_Section/yenzhen-tailoring/contact_page.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-contact-page.png":
       "Yenzhen Tailoring contact page with business information, business hours, and a customer message form",
-    "/forProject_Section/yenzhen-tailoring/homepage_mobilev2.png":
+    "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-mobile-homepage.png":
       "Yenzhen Tailoring homepage rendered on a mobile viewport showing the responsive layout",
-    "/forProject_Section/yenzhen-tailoring/teamEden_jersey.png":
-      "Sample custom Team Eden basketball jersey from the Yenzhen Tailoring product catalog",
-    "/forProject_Section/yenzhen-tailoring/shinshumaru_jersey.png":
-      "Sample custom Shinshumaru basketball jersey from the Yenzhen Tailoring product catalog",
-    "/forProject_Section/yenzhen-tailoring/empress_volleyball.png":
-      "Sample custom Empress volleyball jersey from the Yenzhen Tailoring product catalog",
-    "/forProject_Section/yenzhen-tailoring/sientoDyes_package.png":
-      "Sample custom Siento Dyes team package from the Yenzhen Tailoring product catalog",
-    "/forProject_Section/yenzhen-tailoring/muse_gallery.png":
-      "Finished muse performance uniform displayed in the Yenzhen Tailoring gallery",
   },
   liveUrl: "https://yenzhen-tailoring.vercel.app",
   githubUrl: "https://github.com/SrnceNra7718/yenzhen-tailoring",
@@ -260,7 +250,7 @@ const yenzhenTailoring: Project = {
     results:
       "A complete marketing website for Yenzhen Tailoring was delivered and deployed, presenting the brand's product catalog, finished works, ordering process, and contact flow. The site is responsive across desktop and mobile, uses typed static data for content, and ships with a Supabase schema and admin route scaffolding prepared for the next phase of backend functionality.",
   },
-    ogImage: "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png",
+    ogImage: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png",
 };
 
 const browsByHer: Project = {
@@ -300,25 +290,25 @@ const browsByHer: Project = {
   ],
   backendTech: ["Next.js Route Handlers (API)"],
   images: [
-    "/forProject_Section/brows-by-her/homepage_hero.png",
-    "/forProject_Section/brows-by-her/services_page.png",
-    "/forProject_Section/brows-by-her/gallery_page.png",
-    "/forProject_Section/brows-by-her/pricing_page.png",
-    "/forProject_Section/brows-by-her/about_page.png",
-    "/forProject_Section/brows-by-her/booking_page.png",
+    "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png",
+    "/forProject_Section/brows-by-her/brows-by-her-brow-services.png",
+    "/forProject_Section/brows-by-her/brows-by-her-client-transformation-gallery.png",
+    "/forProject_Section/brows-by-her/brows-by-her-treatment-pricing.png",
+    "/forProject_Section/brows-by-her/brows-by-her-about-studio.png",
+    "/forProject_Section/brows-by-her/brows-by-her-appointment-booking.png",
   ],
   imageAlt: {
-    "/forProject_Section/brows-by-her/homepage_hero.png":
+    "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png":
       "Brows By Her luxury salon homepage hero section with elegant typography, studio tagline, and direct booking call to action",
-    "/forProject_Section/brows-by-her/services_page.png":
+    "/forProject_Section/brows-by-her/brows-by-her-brow-services.png":
       "Brows By Her services catalog showcasing brow sculpt, lamination, hybrid tint, and cosmetic tattoo treatment options",
-    "/forProject_Section/brows-by-her/gallery_page.png":
+    "/forProject_Section/brows-by-her/brows-by-her-client-transformation-gallery.png":
       "Brows By Her client transformation gallery with responsive photo grid and high-definition beauty results",
-    "/forProject_Section/brows-by-her/pricing_page.png":
+    "/forProject_Section/brows-by-her/brows-by-her-treatment-pricing.png":
       "Brows By Her treatment pricing tiers and maintenance packages with transparent service details",
-    "/forProject_Section/brows-by-her/about_page.png":
+    "/forProject_Section/brows-by-her/brows-by-her-about-studio.png":
       "Brows By Her about page presenting the studio philosophy, artist background, and hygiene standards",
-    "/forProject_Section/brows-by-her/booking_page.png":
+    "/forProject_Section/brows-by-her/brows-by-her-appointment-booking.png":
       "Brows By Her appointment booking page integrated with Cal.com for real-time consultation scheduling",
   },
   liveUrl: "https://brows-by-her.vercel.app",
@@ -377,7 +367,7 @@ const browsByHer: Project = {
     results:
       "Delivered a polished, responsive salon platform that elevated the brand identity, consolidated service inquiries, and established a direct booking funnel for new and returning clients.",
   },
-  ogImage: "/forProject_Section/brows-by-her/homepage_hero.png",
+  ogImage: "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png",
 };
 
 const stylishFlowHairBeauty: Project = {
@@ -406,25 +396,25 @@ const stylishFlowHairBeauty: Project = {
     "Google Fonts (Manrope & Inter)",
   ],
   images: [
-    "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png",
-    "/forProject_Section/stylish-flow-hair-beauty/about_section.png",
-    "/forProject_Section/stylish-flow-hair-beauty/services_section.png",
-    "/forProject_Section/stylish-flow-hair-beauty/gallery_section.png",
-    "/forProject_Section/stylish-flow-hair-beauty/testimonials_section.png",
-    "/forProject_Section/stylish-flow-hair-beauty/contact_section.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-about-studio.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-services-menu.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-gallery.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-testimonials.png",
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-contact-section.png",
   ],
   imageAlt: {
-    "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png":
       "Stylish Flow Hair & Beauty homepage hero section with custom gold ribbon brand mark and appointment call to action",
-    "/forProject_Section/stylish-flow-hair-beauty/about_section.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-about-studio.png":
       "Stylish Flow Hair & Beauty studio about section detailing salon philosophy and hair artistry standards",
-    "/forProject_Section/stylish-flow-hair-beauty/services_section.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-services-menu.png":
       "Stylish Flow Hair & Beauty comprehensive service menu with pricing for styling, cuts, colour, and treatments",
-    "/forProject_Section/stylish-flow-hair-beauty/gallery_section.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-gallery.png":
       "Stylish Flow Hair & Beauty filterable client transformation gallery displaying hair styling and colour results",
-    "/forProject_Section/stylish-flow-hair-beauty/testimonials_section.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-testimonials.png":
       "Stylish Flow Hair & Beauty client testimonials and customer reviews highlighting service satisfaction",
-    "/forProject_Section/stylish-flow-hair-beauty/contact_section.png":
+    "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-contact-section.png":
       "Stylish Flow Hair & Beauty contact section with Melbourne salon address, opening hours, and appointment inquiry form",
   },
   liveUrl: "https://stylish-flow-hair-beauty.vercel.app",
@@ -478,7 +468,7 @@ const stylishFlowHairBeauty: Project = {
     results:
       "Delivered an ultra-fast, visually captivating marketing website that provides an effortless browsing experience on both desktop and mobile devices.",
   },
-  ogImage: "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png",
+  ogImage: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png",
 };
 
 const subbieStreetGarageProto: Project = {
@@ -505,22 +495,22 @@ const subbieStreetGarageProto: Project = {
     "Google Fonts (Bebas Neue & Inter)",
   ],
   images: [
-    "/forProject_Section/subbie-street-garage-proto/homepage_hero.png",
-    "/forProject_Section/subbie-street-garage-proto/services_section.png",
-    "/forProject_Section/subbie-street-garage-proto/specialist_section.png",
-    "/forProject_Section/subbie-street-garage-proto/reviews_section.png",
-    "/forProject_Section/subbie-street-garage-proto/contact_section.png",
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png",
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-services.png",
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-specialist-services.png",
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-driver-reviews.png",
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-contact.png",
   ],
   imageAlt: {
-    "/forProject_Section/subbie-street-garage-proto/homepage_hero.png":
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png":
       "Subbie Street Garage prototype hero section featuring animated boxer engine SVG and dark motorsport typography",
-    "/forProject_Section/subbie-street-garage-proto/services_section.png":
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-services.png":
       "Subbie Street Garage prototype service cards showing boxer rebuilds, ECU tuning, and logbook maintenance",
-    "/forProject_Section/subbie-street-garage-proto/specialist_section.png":
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-specialist-services.png":
       "Subbie Street Garage prototype specialist section highlighting Subaru boxer engine and AWD expertise",
-    "/forProject_Section/subbie-street-garage-proto/reviews_section.png":
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-driver-reviews.png":
       "Subbie Street Garage prototype customer testimonials from WRX and STI vehicle owners",
-    "/forProject_Section/subbie-street-garage-proto/contact_section.png":
+    "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-contact.png":
       "Subbie Street Garage prototype contact and location section with Dandenong workshop details and inquiry form",
   },
   liveUrl: "https://subbie-street-garage-proto.vercel.app",
@@ -574,7 +564,7 @@ const subbieStreetGarageProto: Project = {
     results:
       "Successfully validated the brand aesthetic, motorsport identity, and enthusiast engagement hooks, serving as the blueprint for the full Subbie Street Garage production website.",
   },
-  ogImage: "/forProject_Section/subbie-street-garage-proto/homepage_hero.png",
+  ogImage: "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png",
 };
 
 const subbieStreetGarage: Project = {
@@ -609,25 +599,25 @@ const subbieStreetGarage: Project = {
     "tailwind-merge",
   ],
   images: [
-    "/forProject_Section/subbie-street-garage/homepage_hero.png",
-    "/forProject_Section/subbie-street-garage/services_page.png",
-    "/forProject_Section/subbie-street-garage/specialists_page.png",
-    "/forProject_Section/subbie-street-garage/gallery_page.png",
-    "/forProject_Section/subbie-street-garage/quote_page.png",
-    "/forProject_Section/subbie-street-garage/booking_page.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-services.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-specialists.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-workshop-gallery.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-quote-builder.png",
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-appointment-booking.png",
   ],
   imageAlt: {
-    "/forProject_Section/subbie-street-garage/homepage_hero.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png":
       "Subbie Street Garage production homepage hero section with dynamic navigation and service highlights",
-    "/forProject_Section/subbie-street-garage/services_page.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-services.png":
       "Subbie Street Garage dedicated services catalog detailing engine building, transmission, and dyno tuning",
-    "/forProject_Section/subbie-street-garage/specialists_page.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-specialists.png":
       "Subbie Street Garage technical focus page on EJ20, EJ25, FA20, and FA24 Subaru engine platforms",
-    "/forProject_Section/subbie-street-garage/gallery_page.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-workshop-gallery.png":
       "Subbie Street Garage workshop gallery displaying customer vehicle builds and performance projects",
-    "/forProject_Section/subbie-street-garage/quote_page.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-quote-builder.png":
       "Subbie Street Garage interactive quote builder with detailed vehicle specification fields",
-    "/forProject_Section/subbie-street-garage/booking_page.png":
+    "/forProject_Section/subbie-street-garage/subbie-street-garage-appointment-booking.png":
       "Subbie Street Garage appointment booking form with vehicle information and preferred scheduling",
   },
   liveUrl: null,
@@ -686,7 +676,7 @@ const subbieStreetGarage: Project = {
     results:
       "Delivered a high-performance, technically robust web application that establishes Subbie Street Garage as Melbourne's premier independent Subaru specialist.",
   },
-  ogImage: "/forProject_Section/subbie-street-garage/homepage_hero.png",
+  ogImage: "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png",
 };
 
 const seekMigration: Project = {
@@ -715,22 +705,22 @@ const seekMigration: Project = {
     "Google Fonts (DM Sans & Instrument Sans)",
   ],
   images: [
-    "/forProject_Section/seek-migration/homepage_hero.png",
-    "/forProject_Section/seek-migration/services_section.png",
-    "/forProject_Section/seek-migration/destinations_section.png",
-    "/forProject_Section/seek-migration/stories_section.png",
-    "/forProject_Section/seek-migration/contact_section.png",
+    "/forProject_Section/seek-migration/seek-migration-homepage.png",
+    "/forProject_Section/seek-migration/seek-migration-visa-services.png",
+    "/forProject_Section/seek-migration/seek-migration-destinations.png",
+    "/forProject_Section/seek-migration/seek-migration-client-stories.png",
+    "/forProject_Section/seek-migration/seek-migration-consultation-contact.png",
   ],
   imageAlt: {
-    "/forProject_Section/seek-migration/homepage_hero.png":
+    "/forProject_Section/seek-migration/seek-migration-homepage.png":
       "Seek Migration homepage hero section with professional branding, tagline, and consultation booking call to action",
-    "/forProject_Section/seek-migration/services_section.png":
+    "/forProject_Section/seek-migration/seek-migration-visa-services.png":
       "Seek Migration visa pathways breakdown covering skilled migration, student visas, and partner applications",
-    "/forProject_Section/seek-migration/destinations_section.png":
+    "/forProject_Section/seek-migration/seek-migration-destinations.png":
       "Seek Migration Australia and New Zealand destination comparison with animated pathway indicators",
-    "/forProject_Section/seek-migration/stories_section.png":
+    "/forProject_Section/seek-migration/seek-migration-client-stories.png":
       "Seek Migration client success stories featuring testimonials from Filipino migrants living abroad",
-    "/forProject_Section/seek-migration/contact_section.png":
+    "/forProject_Section/seek-migration/seek-migration-consultation-contact.png":
       "Seek Migration consultation booking and office contact section with Manila and Australian details",
   },
   liveUrl: "https://seek-migration.vercel.app",
@@ -784,7 +774,7 @@ const seekMigration: Project = {
     results:
       "Delivered an authoritative, user-friendly migration consultancy platform that streamlines client onboarding and establishes a credible digital presence for prospective immigrants.",
   },
-  ogImage: "/forProject_Section/seek-migration/homepage_hero.png",
+  ogImage: "/forProject_Section/seek-migration/seek-migration-homepage.png",
 };
 
 export const projects: Project[] = [

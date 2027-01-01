@@ -114,6 +114,7 @@ function ProjectImageCycle({
           alt=""
           aria-hidden="true"
           loading={isActive ? "eager" : "lazy"}
+          priority={isActive && imageState.currentIndex === 0}
           decoding="async"
           fill
           sizes="(max-width: 768px) 100vw, 50vw"
