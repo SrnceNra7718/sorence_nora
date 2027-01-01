@@ -42,7 +42,7 @@ export const blogContent: Record<string, BlogContent> = {
       "Case Study",
     ],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/seek-migration/homepage_hero.png",
+    ogImage: "/forProject_Section/seek-migration/seek-migration-homepage.png",
     content: [
       {
         type: "paragraph",
@@ -102,7 +102,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/seek-migration/homepage_hero.png",
+        src: "/forProject_Section/seek-migration/seek-migration-homepage.png",
         alt: "Seek Migration homepage hero section with professional branding, tagline, and consultation booking call to action",
         caption:
           "The homepage hero establishes authority immediately and routes visitors to the consultation flow.",
@@ -118,7 +118,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/seek-migration/services_section.png",
+        src: "/forProject_Section/seek-migration/seek-migration-visa-services.png",
         alt: "Seek Migration visa pathways breakdown covering skilled migration, student visas, and partner applications",
         caption:
           "Each visa category is presented as a scannable card with the subclass number and key requirements.",
@@ -129,7 +129,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/seek-migration/destinations_section.png",
+        src: "/forProject_Section/seek-migration/seek-migration-destinations.png",
         alt: "Seek Migration Australia and New Zealand destination comparison with animated pathway indicators",
         caption:
           "The destination comparison uses tab-based interactivity to contrast both countries at a glance.",
@@ -173,7 +173,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/seek-migration/stories_section.png",
+        src: "/forProject_Section/seek-migration/seek-migration-client-stories.png",
         alt: "Seek Migration client success stories featuring testimonials from Filipino migrants living abroad",
         caption:
           "Verified success stories include subclass, timeline, and outcome to build credibility.",
@@ -245,7 +245,7 @@ export const blogContent: Record<string, BlogContent> = {
       "Case Study",
     ],
     readingTime: "8 min read",
-    ogImage: "/forProject_Section/subbie-street-garage/homepage_hero.png",
+    ogImage: "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png",
     content: [
       {
         type: "paragraph",
@@ -315,7 +315,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/subbie-street-garage/homepage_hero.png",
+        src: "/forProject_Section/subbie-street-garage/subbie-street-garage-homepage.png",
         alt: "Subbie Street Garage production homepage hero section with dynamic navigation and service highlights",
         caption:
           "The production homepage introduces the brand with a dynamic navigation and service highlights.",
@@ -374,14 +374,14 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/subbie-street-garage/quote_page.png",
+        src: "/forProject_Section/subbie-street-garage/subbie-street-garage-quote-builder.png",
         alt: "Subbie Street Garage interactive quote builder with detailed vehicle specification fields",
         caption:
           "The quote builder captures detailed vehicle specifications with type-safe Zod validation at each step.",
       },
       {
         type: "image",
-        src: "/forProject_Section/subbie-street-garage/services_page.png",
+        src: "/forProject_Section/subbie-street-garage/subbie-street-garage-services.png",
         alt: "Subbie Street Garage dedicated services catalog detailing engine building, transmission, and dyno tuning",
         caption:
           "Services are organized into route-driven pages for engine builds, transmission, and dyno tuning.",
@@ -454,7 +454,7 @@ export const blogContent: Record<string, BlogContent> = {
     tag: "Project Case Study",
     tags: ["HTML5", "CSS3", "SVG Animation", "JavaScript", "Case Study"],
     readingTime: "5 min read",
-    ogImage: "/forProject_Section/subbie-street-garage-proto/homepage_hero.png",
+    ogImage: "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png",
     content: [
       {
         type: "paragraph",
@@ -541,7 +541,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/subbie-street-garage-proto/homepage_hero.png",
+        src: "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-homepage.png",
         alt: "Subbie Street Garage prototype hero section featuring animated boxer engine SVG and dark motorsport typography",
         caption:
           "The hero section features the animated SVG boxer engine as the primary visual anchor.",
@@ -566,7 +566,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/subbie-street-garage-proto/services_section.png",
+        src: "/forProject_Section/subbie-street-garage-proto/subbie-street-garage-prototype-services.png",
         alt: "Subbie Street Garage prototype service cards showing boxer rebuilds, ECU tuning, and logbook maintenance",
         caption:
           "Service cards use the orange accent against dark backgrounds for clear hierarchy.",
@@ -624,7 +624,7 @@ export const blogContent: Record<string, BlogContent> = {
       "Case Study",
     ],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png",
+    ogImage: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png",
     content: [
       {
         type: "paragraph",
@@ -684,7 +684,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/stylish-flow-hair-beauty/homepage_hero.png",
+        src: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-homepage-hero.png",
         alt: "Stylish Flow Hair & Beauty homepage hero section with custom gold ribbon brand mark and appointment call to action",
         caption:
           "The homepage hero features a custom gold ribbon brand mark and a direct booking call to action.",
@@ -723,7 +723,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/stylish-flow-hair-beauty/gallery_section.png",
+        src: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-gallery.png",
         alt: "Stylish Flow Hair & Beauty filterable client transformation gallery displaying hair styling and colour results",
         caption:
           "The gallery reflows instantly when category filters are applied.",
@@ -739,14 +739,14 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/stylish-flow-hair-beauty/services_section.png",
+        src: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-services-menu.png",
         alt: "Stylish Flow Hair & Beauty comprehensive service menu with pricing for styling, cuts, colour, and treatments",
         caption:
           "The service menu uses accordion sections to keep the page scannable.",
       },
       {
         type: "image",
-        src: "/forProject_Section/stylish-flow-hair-beauty/testimonials_section.png",
+        src: "/forProject_Section/stylish-flow-hair-beauty/stylish-flow-hair-beauty-client-testimonials.png",
         alt: "Stylish Flow Hair & Beauty client testimonials and customer reviews highlighting service satisfaction",
         caption:
           "Client testimonials are presented as a carousel with auto-pause on hover.",
@@ -815,7 +815,7 @@ export const blogContent: Record<string, BlogContent> = {
       "Case Study",
     ],
     readingTime: "7 min read",
-    ogImage: "/forProject_Section/brows-by-her/homepage_hero.png",
+    ogImage: "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png",
     content: [
       {
         type: "paragraph",
@@ -878,7 +878,7 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/brows-by-her/homepage_hero.png",
+        src: "/forProject_Section/brows-by-her/brows-by-her-homepage-hero.png",
         alt: "Brows By Her luxury salon homepage hero section with elegant typography, studio tagline, and direct booking call to action",
         caption:
           "The homepage hero establishes the luxury aesthetic with warm gold, charcoal, and cream tones.",
@@ -907,14 +907,14 @@ export const blogContent: Record<string, BlogContent> = {
       },
       {
         type: "image",
-        src: "/forProject_Section/brows-by-her/services_page.png",
+        src: "/forProject_Section/brows-by-her/brows-by-her-brow-services.png",
         alt: "Brows By Her services catalog showcasing brow sculpt, lamination, hybrid tint, and cosmetic tattoo treatment options",
         caption:
           "The service catalog uses consistent card layouts with clear treatment descriptions.",
       },
       {
         type: "image",
-        src: "/forProject_Section/brows-by-her/gallery_page.png",
+        src: "/forProject_Section/brows-by-her/brows-by-her-client-transformation-gallery.png",
         alt: "Brows By Her client transformation gallery with responsive photo grid and high-definition beauty results",
         caption:
           "The gallery provides high-resolution before-and-after results with lightbox inspection.",
@@ -953,7 +953,7 @@ const contactSchema = z.object({
       },
       {
         type: "image",
-        src: "/forProject_Section/brows-by-her/booking_page.png",
+        src: "/forProject_Section/brows-by-her/brows-by-her-appointment-booking.png",
         alt: "Brows By Her appointment booking page integrated with Cal.com for real-time consultation scheduling",
         caption:
           "Cal.com is seamlessly integrated into the brand's visual system for appointment booking.",
@@ -1019,7 +1019,7 @@ const contactSchema = z.object({
       "Case Study",
     ],
     readingTime: "7 min read",
-    ogImage: "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png",
+    ogImage: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png",
     content: [
       {
         type: "paragraph",
@@ -1128,7 +1128,7 @@ const contactSchema = z.object({
       },
       {
         type: "image",
-        src: "/forProject_Section/yenzhen-tailoring/products_page.png",
+        src: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-product-catalog.png",
         alt: "Yenzhen Tailoring product catalog page showing a responsive grid of custom sportswear items with category filters",
         caption:
           "The product catalog uses category filtering to make a large collection easier to browse.",
@@ -1139,7 +1139,7 @@ const contactSchema = z.object({
       },
       {
         type: "image",
-        src: "/forProject_Section/yenzhen-tailoring/gallery_page.png",
+        src: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-finished-works-gallery.png",
         alt: "Yenzhen Tailoring finished works gallery displaying completed custom sportswear projects in a responsive image grid with lightbox",
         caption:
           "Completed projects are presented in a gallery designed for quick browsing and closer inspection.",
@@ -1155,7 +1155,7 @@ const contactSchema = z.object({
       },
       {
         type: "image",
-        src: "/forProject_Section/yenzhen-tailoring/homepage_pagev3.png",
+        src: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-homepage.png",
         alt: "Yenzhen Tailoring homepage hero section with the brand name, tagline, and calls to action for browsing products and team packages",
         caption:
           "The homepage introduces the brand and routes visitors toward products, packages, and inquiries.",
@@ -1166,7 +1166,7 @@ const contactSchema = z.object({
       },
       {
         type: "image",
-        src: "/forProject_Section/yenzhen-tailoring/homepage_mobilev2.png",
+        src: "/forProject_Section/yenzhen-tailoring/yenzhen-tailoring-mobile-homepage.png",
         alt: "Yenzhen Tailoring homepage rendered on a mobile viewport showing the responsive layout",
         caption:
           "The mobile layout keeps the hero, navigation, and primary calls to action accessible.",
@@ -1253,7 +1253,7 @@ const contactSchema = z.object({
     tag: "Project Case Study",
     tags: ["Next.js", "Supabase", "TypeScript", "Case Study"],
     readingTime: "6 min read",
-    ogImage: "/forProject_Section/scs.png",
+    ogImage: "/forProject_Section/student-clearance-monitor-dashboard.png",
     content: [
       {
         type: "paragraph",
@@ -1371,7 +1371,7 @@ export async function getClearanceStatus(studentId: string) {
     tag: "Development Practices",
     tags: ["Next.js", "Frontend Development", "Architecture"],
     readingTime: "5 min read",
-    ogImage: "/forProject_Section/scs.png",
+    ogImage: "/forProject_Section/student-clearance-monitor-dashboard.png",
     content: [
       {
         type: "paragraph",
@@ -1481,7 +1481,7 @@ export async function getClearanceStatus(studentId: string) {
     tag: "Responsive Design",
     tags: ["Tailwind CSS", "Responsive Design", "CSS"],
     readingTime: "4 min read",
-    ogImage: "/forProject_Section/scs.png",
+    ogImage: "/forProject_Section/student-clearance-monitor-dashboard.png",
     content: [
       {
         type: "paragraph",

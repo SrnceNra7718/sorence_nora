@@ -185,7 +185,10 @@ export function projectJsonLd(project: {
   name: string;
   description: string;
   slug: string;
-  image: string;
+  images: Array<{
+    url: string;
+    caption?: string;
+  }>;
   dateCreated: string;
   author: string;
   url?: string;
@@ -200,7 +203,12 @@ export function projectJsonLd(project: {
     url: absoluteUrl(
       project.url ?? `${siteConfig.siteUrl}/projects/${project.slug}`,
     ),
-    image: absoluteUrl(project.image),
+    image: project.images.map((image) => ({
+      "@type": "ImageObject",
+      url: absoluteUrl(image.url),
+      contentUrl: absoluteUrl(image.url),
+      ...(image.caption ? { caption: image.caption } : {}),
+    })),
     author: {
       "@type": "Person",
       name: project.author,
@@ -219,7 +227,7 @@ export function profilePageJsonLd(url = siteConfig.siteUrl) {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "@id": `${url}#profile`,
-    name: `${siteConfig.name} | Frontend Developer Portfolio`,
+    name: `${siteConfig.name} | Full-Stack Web Developer Portfolio`,
     url,
     mainEntity: personJsonLd(),
   };

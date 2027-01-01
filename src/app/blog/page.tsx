@@ -99,6 +99,7 @@ const BlogPage = () => {
                         alt={post.title}
                         fill
                         sizes="(max-width: 768px) 100vw, 40vw"
+                        priority={post.slug === blogPosts[0]?.slug}
                         className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.025]"
                       />
                     </div>
