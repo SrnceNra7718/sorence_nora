@@ -46,6 +46,12 @@
   justify-self: center;
 }
 
+@media (min-width: 1101px) {
+  .profileReveal {
+    align-self: start;
+  }
+}
+
 .leadInReveal:global(.in) .leadIn path {
   stroke-dashoffset: 0;
 }
@@ -1322,6 +1328,10 @@
   min-height: 360px;
 }
 
+.stage > [role="tabpanel"] {
+  width: 100%;
+}
+
 .art {
   width: 100%;
   max-width: 440px;
@@ -1393,6 +1403,12 @@
   fill: none;
   stroke: rgba(var(--accent-rgb), 0.6);
   stroke-width: 1.4;
+}
+
+@media (min-width: 1101px) {
+  .art {
+    max-width: none;
+  }
 }
 
 .art text {

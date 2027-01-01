@@ -205,6 +205,14 @@ export default function TechConstellation() {
       if (pickedRef.current && off(pickedRef.current.group)) {
         setPicked(null);
       }
+      const targetNode = TECH_NODES.find(
+        (node) => value === "all" || node.group === value
+      );
+      if (targetNode) {
+        nodeRefs.current
+          .get(targetNode.name)
+          ?.el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
     },
     [setFrontendFilter]
   );

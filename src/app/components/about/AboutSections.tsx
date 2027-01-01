@@ -44,8 +44,6 @@ export default function AboutSections() {
   const handleSetFrontendFilter = useCallback(
     (value: string) => {
       setFrontendFilterState(value);
-      const toolkit = document.getElementById("toolkit");
-      if (toolkit) toolkit.scrollIntoView({ behavior: "smooth", block: "start" });
     },
     []
   );
