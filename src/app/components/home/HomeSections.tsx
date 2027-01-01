@@ -1,3 +1,4 @@
+import Image from "next/image";
 import "../../home.css";
 
 export default function HomeSections() {
@@ -120,23 +121,24 @@ export default function HomeSections() {
             <p>Clear visual hierarchy, consistent spacing and interactions that behave as expected affect usability, trust and conversion. Drag the handle to compare the same page before and after.</p>
           </div>
           <div className="compare" id="compare" style={{ ["--pos" as any]: "8%" }}>
-            <div className="pane pane-before" aria-hidden="true">
-              <div className="messy">
-                <small>home | about | services | contact | blog</small>
-                <h4>WELCOME to our business website!!</h4>
-                <p>We offer many services and products for all your needs and wants and we have been around for years and years.</p>
-                <div className="messy-btns"><span>Submit</span><span>Click here</span><span>Learn more</span></div>
-              </div>
+            <div className="pane pane-before">
+              <Image
+                src="/forProject_Section/trans-tasman-visa-services-before.png"
+                alt="Original Trans-Tasman visa services homepage with default browser styling and unstructured content"
+                fill
+                sizes="(max-width: 1024px) 100vw, 55vw"
+                className="compare-image"
+              />
               <span className="tag tag-l">Before</span>
             </div>
-            <div className="pane pane-after" aria-hidden="true">
-              <div className="clean">
-                <span className="clean-brand">Your business</span>
-                <h4>Plumbing repairs, fixed today.</h4>
-                <p>Licensed local plumbers with upfront pricing and same-day visits.</p>
-                <span className="clean-cta">Request a quote</span>
-                <span className="clean-note">Reply within one business day</span>
-              </div>
+            <div className="pane pane-after">
+              <Image
+                src="/forProject_Section/trans-tasman-visa-services-after.png"
+                alt="Redesigned Trans-Tasman visa services homepage with a polished dark theme, clear calls to action, and destination-focused visuals"
+                fill
+                sizes="(max-width: 1024px) 100vw, 55vw"
+                className="compare-image"
+              />
               <span className="tag tag-r">After</span>
             </div>
             <span className="handle" aria-hidden="true"><i></i></span>
